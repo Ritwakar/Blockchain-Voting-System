@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  body {
+    background: #ffffff;
+  }
+
+  .site-header {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(57deg, #34d8eb, #7ee8f7);
+    clip-path: polygon(0% 0%, 100% 0%, 100% 70%, 0% 100%);
+    display: flex;
+    flex-direction: column;
+  }
+
+  nav {
+    width: 100%;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+  }
+
+  .logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .logo h1 {
+font-size: 42px;
+font-weight: 900;
+text-align: center;
+/* text-transform: uppercase; */
+color: white; /* Changed text color to white */
+text-shadow:
+  1px 1px 0 #000,
+  2px 2px 2px #444,
+  3px 3px 3px #666;
+animation: bounce3D 6s infinite ease-in-out;
+}
+
+/* @keyframes bounce3D {
+0%, 100% {
+  transform: translateY(0);
+  text-shadow:
+    1px 1px 0 #000,
+    2px 2px 2px #444,
+    3px 3px 3px #666;
+}
+50% {
+  transform: translateY(-8px);
+  text-shadow:
+    2px 2px 3px #000,
+    4px 4px 6px #444,
+    6px 6px 8px #666;
+}
+} */
+
+
+  section {
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    animation: fadeIn 1.2s ease-in-out;
+  }
+
+  .leftside {
+    width: 60%;
+  }
+
+  .leftside img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    animation: slideIn 1.4s ease forwards;
+  }
+
+  .rightside {
+    width: 40%;
+    text-align: center;
+    color: white;
+    animation: fadeInUp 1.2s ease forwards;
+  }
+
+  .rightside h1 {
+    font-size: 50px;
+    font-weight: 900;
+    text-transform: uppercase;
+  }
+
+  .rightside p {
+    font-size: 1.1rem;
+    padding: 30px 0;
+  }
+
+  .rightside a {
+    text-decoration: none;
+  }
+
+  .rightside button {
+    font-size: 17px;
+    font-weight: 600;
+    text-transform: uppercase;
+    background: linear-gradient(145deg, #34d8eb, #b1ebf2);
+    color: #000;
+    border: none;
+    border-radius: 30px;
+    padding: 15px 35px;
+    margin: 10px;
+    box-shadow: 4px 4px 8px rgba(0,0,0,0.3), inset 2px 2px 4px rgba(255,255,255,0.2);
+    transition: all 0.3s ease;
+    position: relative;
+  }
+
+  .rightside button:hover {
+    background: linear-gradient(145deg, #3b9eea, #7dd4f2);
+    color: white;
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25), 0 0 10px #0f4c75;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes slideIn {
+    from { transform: translateX(-50px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+  }
+
+  @media (max-width: 768px) {
+    section {
+      flex-direction: column;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .leftside, .rightside {
+      width: 100%;
+    }
+
+    .leftside img {
+      width: 100%;
+      max-width: 400px;
+      margin-bottom: 20px;
+    }
+
+    .rightside h1 {
+      font-size: 36px;
+    }
+
+    .rightside button {
+      width: 80%;
+    }
+  }
